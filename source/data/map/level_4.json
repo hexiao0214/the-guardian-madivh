@@ -1,0 +1,159 @@
+{
+    "background_type": 0,
+    "choosebar_type": 1,
+    "card_pool": [
+        {
+            "name": "Peashooter"
+        },
+        {
+            "name": "SnowPea"
+        },
+        {
+            "name": "WallNut"
+        },
+        {
+            "name": "CherryBomb"
+        },
+        {
+            "name": "RepeaterPea"
+        },
+        {
+            "name": "Chomper"
+        },
+        {
+            "name": "PotatoMine"
+        }
+    ],
+    "horde_list": [
+        {
+            "time": 1000,
+            "map_y": 1,
+            "name": "Grunt"
+        },
+        {
+            "time": 6000,
+            "map_y": 3,
+            "name": "Troll"
+        },
+        {
+            "time": 10000,
+            "map_y": 0,
+            "name": "OrcWarrior"
+        },
+        {
+            "time": 14000,
+            "map_y": 2,
+            "name": "Skeleton"
+        },
+        {
+            "time": 18000,
+            "map_y": 4,
+            "name": "OrcChieftain"
+        },
+        {
+            "time": 22000,
+            "map_y": 0,
+            "name": "Grunt"
+        },
+        {
+            "time": 26000,
+            "map_y": 3,
+            "name": "OrcChieftain"
+        },
+        {
+            "time": 30000,
+            "map_y": 4,
+            "name": "Grunt"
+        },
+        {
+            "time": 32000,
+            "map_y": 3,
+            "name": "Skeleton"
+        },
+        {
+            "time": 34000,
+            "map_y": 1,
+            "name": "Troll"
+        },
+        {
+            "time": 36000,
+            "map_y": 2,
+            "name": "OrcWarrior"
+        },
+        {
+            "time": 38000,
+            "map_y": 0,
+            "name": "OrcChieftain"
+        },
+        {
+            "time": 40000,
+            "map_y": 1,
+            "name": "OrcWarrior"
+        },
+        {
+            "time": 42000,
+            "map_y": 1,
+            "name": "Skeleton"
+        },
+        {
+            "time": 60000,
+            "map_y": 4,
+            "name": "Grunt"
+        },
+        {
+            "time": 61000,
+            "map_y": 3,
+            "name": "Skeleton"
+        },
+        {
+            "time": 62000,
+            "map_y": 1,
+            "name": "Troll"
+        },
+        {
+            "time": 63000,
+            "map_y": 2,
+            "name": "Grunt"
+        },
+        {
+            "time": 64000,
+            "map_y": 0,
+            "name": "OrcChieftain"
+        },
+        {
+            "time": 65000,
+            "map_y": 1,
+            "name": "OrcWarrior"
+        },
+        {
+            "time": 66000,
+            "map_y": 2,
+            "name": "Grunt"
+        },
+        {
+            "time": 67000,
+            "map_y": 4,
+            "name": "OrcChieftain"
+        },
+        {
+            "time": 68000,
+            "map_y": 3,
+            "name": "Skeleton"
+        },
+        {
+            "time": 69000,
+            "map_y": 1,
+            "name": "Troll"
+        },
+        {
+            "time": 70000,
+            "map_y": 4,
+            "name": "OrcChieftain"
+        },
+        {
+            "time": 71000,
+            "map_y": 0,
+            "name": "Troll"
+        }
+    ]
+}

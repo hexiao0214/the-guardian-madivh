@@ -1,0 +1,27 @@
+{
+    "horde_image_rect":{
+        "Grunt":{"x":62, "width":90},
+        "GruntAttack":{"x":62, "width":90},
+        "GruntLostHead":{"x":62, "width":90},
+        "GruntLostHeadAttack":{"x":62, "width":90},
+        "GruntDie":{"x":0, "width":164},
+        "HordeHead":{"x":40, "width":80},
+        "BoomDie":{"x":68, "width":80},
+        "OrcWarrior":{"x":80, "width":80},
+        "OrcWarriorAttack":{"x":79, "width":87},
+        "OrcChieftain":{"x":54, "width":90},
+        "OrcChieftainAttack":{"x":46, "width":90},
+        "Troll":{"x":56, "width":110},
+        "TrollAttack":{"x":60, "width":100},
+        "TrollLostHead":{"x":55, "width":110},
+        "TrollLostHeadAttack":{"x":55, "width":110},
+        "Skeleton":{"x":48, "width":92},
+        "SkeletonAttack":{"x":48, "width":92},
+        "SkeletonNoPaper":{"x":40, "width":98},
+        "SkeletonNoPaperAttack":{"x":48, "width":92},
+        "SkeletonLostHead":{"x":44, "width":96},
+        "SkeletonLostHeadAttack":{"x":48, "width":92},
+        "SkeletonDie":{"x":0, "width":100}
+    },
+    "zombie_image_rect":"horde_image_rect"
+}

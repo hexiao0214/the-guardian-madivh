@@ -1,0 +1,9 @@
+{
+    "alliance_image_rect":{
+        "ArcaneNormal":{"x":28, "y":0, "width":28, "height":34},
+        "ArcaneIce":{"x":26, "y":0, "width":30, "height":34},
+        "PuffMystery":{"x":0, "y":28, "width":35, "height":38},
+        "MineTrap":{"x":0, "y":0, "width":75, "height":55}
+    },
+    "plant_image_rect":"alliance_image_rect"
+}

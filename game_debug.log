@@ -1,0 +1,97 @@
+2026-03-20 14:11:48,593 - INFO - 图形加载完成: 成功加载 105 个资源, 失败 0 个
+2026-03-20 15:56:50,295 - INFO - 图形加载完成: 成功加载 105 个资源, 失败 0 个
+2026-03-20 15:56:50,933 - INFO - 图形加载完成: 成功加载 105 个资源, 失败 0 个
+2026-03-20 15:56:59,577 - DEBUG - 卡片点击: MysticFlower
+2026-03-20 15:56:59,578 - INFO - setupMouseImage: 尝试加载植物 'MysticFlower'
+2026-03-20 15:56:59,578 - DEBUG - 找到植物图形资源: MysticFlower
+2026-03-20 15:56:59,578 - INFO - 成功设置鼠标图像: MysticFlower
+2026-03-20 15:56:59,977 - INFO - 放置植物: MysticFlower at (155, 160)
+2026-03-20 15:56:59,977 - INFO - 成功放置植物: MysticFlower
+2026-03-20 15:57:02,198 - DEBUG - 卡片点击: PuffMystery
+2026-03-20 15:57:02,199 - INFO - setupMouseImage: 尝试加载植物 'PuffMystery'
+2026-03-20 15:57:02,199 - DEBUG - 找到植物图形资源: PuffMystery
+2026-03-20 15:57:02,200 - INFO - 成功设置鼠标图像: PuffMystery
+2026-03-20 15:57:02,690 - INFO - 放置植物: PuffMystery at (555, 160)
+2026-03-20 15:57:02,691 - INFO - 成功放置植物: PuffMystery
+2026-03-20 15:57:11,264 - DEBUG - 卡片点击: MysticFlower
+2026-03-20 15:57:11,265 - INFO - setupMouseImage: 尝试加载植物 'MysticFlower'
+2026-03-20 15:57:11,266 - DEBUG - 找到植物图形资源: MysticFlower
+2026-03-20 15:57:11,267 - INFO - 成功设置鼠标图像: MysticFlower
+2026-03-20 15:57:11,763 - INFO - 放置植物: MysticFlower at (155, 260)
+2026-03-20 15:57:11,763 - INFO - 成功放置植物: MysticFlower
+2026-03-20 15:57:15,988 - DEBUG - 卡片点击: PuffMystery
+2026-03-20 15:57:15,988 - INFO - setupMouseImage: 尝试加载植物 'PuffMystery'
+2026-03-20 15:57:15,989 - DEBUG - 找到植物图形资源: PuffMystery
+2026-03-20 15:57:15,990 - INFO - 成功设置鼠标图像: PuffMystery
+2026-03-20 15:57:16,582 - INFO - 放置植物: PuffMystery at (475, 160)
+2026-03-20 15:57:16,583 - INFO - 成功放置植物: PuffMystery
+2026-03-20 15:57:18,912 - DEBUG - Created zombie: NormalZombie at row 0
+2026-03-20 15:57:19,476 - DEBUG - 卡片点击: MysticFlower
+2026-03-20 15:57:19,477 - INFO - setupMouseImage: 尝试加载植物 'MysticFlower'
+2026-03-20 15:57:19,479 - DEBUG - 找到植物图形资源: MysticFlower
+2026-03-20 15:57:19,479 - INFO - 成功设置鼠标图像: MysticFlower
+2026-03-20 15:57:20,208 - INFO - 放置植物: MysticFlower at (155, 360)
+2026-03-20 15:57:20,209 - INFO - 成功放置植物: MysticFlower
+2026-03-20 15:57:28,373 - DEBUG - 卡片点击: MysticFlower
+2026-03-20 15:57:28,373 - INFO - setupMouseImage: 尝试加载植物 'MysticFlower'
+2026-03-20 15:57:28,374 - DEBUG - 找到植物图形资源: MysticFlower
+2026-03-20 15:57:28,375 - INFO - 成功设置鼠标图像: MysticFlower
+2026-03-20 15:57:28,865 - INFO - 放置植物: MysticFlower at (155, 460)
+2026-03-20 15:57:28,865 - INFO - 成功放置植物: MysticFlower
+2026-03-20 15:57:30,708 - DEBUG - 卡片点击: PuffMystery
+2026-03-20 15:57:30,709 - INFO - setupMouseImage: 尝试加载植物 'PuffMystery'
+2026-03-20 15:57:30,709 - DEBUG - 找到植物图形资源: PuffMystery
+2026-03-20 15:57:30,711 - INFO - 成功设置鼠标图像: PuffMystery
+2026-03-20 15:57:31,400 - INFO - 放置植物: PuffMystery at (555, 360)
+2026-03-20 15:57:31,401 - INFO - 成功放置植物: PuffMystery
+2026-03-20 15:57:35,074 - DEBUG - 卡片点击: MineTrap
+2026-03-20 15:57:35,075 - INFO - setupMouseImage: 尝试加载植物 'MineTrap'
+2026-03-20 15:57:35,075 - DEBUG - 找到植物图形资源: MineTrap
+2026-03-20 15:57:35,078 - INFO - 成功设置鼠标图像: MineTrap
+2026-03-20 15:57:38,915 - DEBUG - Created zombie: FlagZombie at row 2
+2026-03-20 15:57:39,237 - DEBUG - 卡片点击: Mage
+2026-03-20 15:57:39,238 - INFO - setupMouseImage: 尝试加载植物 'Mage'
+2026-03-20 15:57:39,240 - DEBUG - 找到植物图形资源: Mage
+2026-03-20 15:57:39,240 - INFO - 成功设置鼠标图像: Mage
+2026-03-20 15:57:39,861 - INFO - 放置植物: Mage at (75, 160)
+2026-03-20 15:57:39,862 - INFO - 成功放置植物: Mage
+2026-03-20 15:57:41,906 - DEBUG - 卡片点击: PuffMystery
+2026-03-20 15:57:41,907 - INFO - setupMouseImage: 尝试加载植物 'PuffMystery'
+2026-03-20 15:57:41,907 - DEBUG - 找到植物图形资源: PuffMystery
+2026-03-20 15:57:41,909 - INFO - 成功设置鼠标图像: PuffMystery
+2026-03-20 15:57:42,979 - INFO - 放置植物: PuffMystery at (555, 560)
+2026-03-20 15:57:42,979 - INFO - 成功放置植物: PuffMystery
+2026-03-20 15:57:47,407 - DEBUG - 卡片点击: MysticFlower
+2026-03-20 15:57:47,408 - INFO - setupMouseImage: 尝试加载植物 'MysticFlower'
+2026-03-20 15:57:47,408 - DEBUG - 找到植物图形资源: MysticFlower
+2026-03-20 15:57:47,410 - INFO - 成功设置鼠标图像: MysticFlower
+2026-03-20 15:57:48,159 - INFO - 放置植物: MysticFlower at (155, 560)
+2026-03-20 15:57:48,161 - INFO - 成功放置植物: MysticFlower
+2026-03-20 15:57:48,918 - DEBUG - Created zombie: NormalZombie at row 4
+2026-03-20 15:57:50,643 - DEBUG - 卡片点击: PuffMystery
+2026-03-20 15:57:50,644 - INFO - setupMouseImage: 尝试加载植物 'PuffMystery'
+2026-03-20 15:57:50,644 - DEBUG - 找到植物图形资源: PuffMystery
+2026-03-20 15:57:50,646 - INFO - 成功设置鼠标图像: PuffMystery
+2026-03-20 15:57:51,455 - INFO - 放置植物: PuffMystery at (475, 360)
+2026-03-20 15:57:51,455 - INFO - 成功放置植物: PuffMystery
+2026-03-20 15:57:59,179 - DEBUG - 卡片点击: PuffMystery
+2026-03-20 15:57:59,179 - INFO - setupMouseImage: 尝试加载植物 'PuffMystery'
+2026-03-20 15:57:59,180 - DEBUG - 找到植物图形资源: PuffMystery
+2026-03-20 15:57:59,181 - INFO - 成功设置鼠标图像: PuffMystery
+2026-03-20 15:58:00,779 - INFO - 放置植物: PuffMystery at (395, 360)
+2026-03-20 15:58:00,779 - INFO - 成功放置植物: PuffMystery
+2026-03-20 15:58:03,313 - DEBUG - 卡片点击: IceMage
+2026-03-20 15:58:03,314 - INFO - setupMouseImage: 尝试加载植物 'IceMage'
+2026-03-20 15:58:03,314 - DEBUG - 找到植物图形资源: IceMage
+2026-03-20 15:58:03,316 - INFO - 成功设置鼠标图像: IceMage
+2026-03-20 15:58:04,095 - INFO - 放置植物: IceMage at (75, 560)
+2026-03-20 15:58:04,095 - INFO - 成功放置植物: IceMage
+2026-03-20 15:58:08,905 - DEBUG - Created zombie: NormalZombie at row 3
+2026-03-20 15:58:10,911 - DEBUG - Created zombie: FlagZombie at row 1
+2026-03-20 15:58:12,910 - DEBUG - Created zombie: NormalZombie at row 2
+2026-03-20 15:58:13,286 - DEBUG - 卡片点击: Mage
+2026-03-20 15:58:13,287 - INFO - setupMouseImage: 尝试加载植物 'Mage'
+2026-03-20 15:58:13,288 - DEBUG - 找到植物图形资源: Mage
+2026-03-20 15:58:13,288 - INFO - 成功设置鼠标图像: Mage
+2026-03-20 15:58:14,160 - INFO - 放置植物: Mage at (75, 360)
+2026-03-20 15:58:14,161 - INFO - 成功放置植物: Mage

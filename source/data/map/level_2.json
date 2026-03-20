@@ -1,0 +1,71 @@
+{
+    "background_type": 0,
+    "init_mana_value": 50,
+    "horde_list": [
+        {
+            "time": 20000,
+            "map_y": 0,
+            "name": "Grunt"
+        },
+        {
+            "time": 40000,
+            "map_y": 2,
+            "name": "Troll"
+        },
+        {
+            "time": 50000,
+            "map_y": 4,
+            "name": "OrcWarrior"
+        },
+        {
+            "time": 70000,
+            "map_y": 3,
+            "name": "OrcWarrior"
+        },
+        {
+            "time": 72000,
+            "map_y": 1,
+            "name": "Troll"
+        },
+        {
+            "time": 74000,
+            "map_y": 2,
+            "name": "OrcWarrior"
+        },
+        {
+            "time": 90000,
+            "map_y": 0,
+            "name": "Troll"
+        },
+        {
+            "time": 91000,
+            "map_y": 1,
+            "name": "OrcWarrior"
+        },
+        {
+            "time": 92000,
+            "map_y": 2,
+            "name": "Grunt"
+        },
+        {
+            "time": 93000,
+            "map_y": 3,
+            "name": "OrcWarrior"
+        },
+        {
+            "time": 94000,
+            "map_y": 0,
+            "name": "Grunt"
+        },
+        {
+            "time": 95000,
+            "map_y": 4,
+            "name": "Troll"
+        },
+        {
+            "time": 96000,
+            "map_y": 1,
+            "name": "OrcWarrior"
+        }
+    ]
+}

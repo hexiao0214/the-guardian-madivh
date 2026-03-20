@@ -1,0 +1,129 @@
+{
+    "background_type": 4,
+    "choosebar_type": 2,
+    "card_pool": [
+        {
+            "name": "WallNutBowling"
+        },
+        {
+            "name": "RedWallNutBowling"
+        }
+    ],
+    "horde_list": [
+        {
+            "time": 1000,
+            "map_y": 1,
+            "name": "Grunt"
+        },
+        {
+            "time": 10000,
+            "map_y": 3,
+            "name": "Troll"
+        },
+        {
+            "time": 12000,
+            "map_y": 0,
+            "name": "OrcWarrior"
+        },
+        {
+            "time": 14000,
+            "map_y": 2,
+            "name": "Skeleton"
+        },
+        {
+            "time": 18000,
+            "map_y": 4,
+            "name": "OrcChieftain"
+        },
+        {
+            "time": 22000,
+            "map_y": 3,
+            "name": "Grunt"
+        },
+        {
+            "time": 26000,
+            "map_y": 1,
+            "name": "OrcChieftain"
+        },
+        {
+            "time": 30000,
+            "map_y": 4,
+            "name": "Grunt"
+        },
+        {
+            "time": 32000,
+            "map_y": 3,
+            "name": "Skeleton"
+        },
+        {
+            "time": 34000,
+            "map_y": 1,
+            "name": "Troll"
+        },
+        {
+            "time": 36000,
+            "map_y": 2,
+            "name": "OrcWarrior"
+        },
+        {
+            "time": 40000,
+            "map_y": 1,
+            "name": "OrcWarrior"
+        },
+        {
+            "time": 42000,
+            "map_y": 1,
+            "name": "Skeleton"
+        },
+        {
+            "time": 50000,
+            "map_y": 4,
+            "name": "Grunt"
+        },
+        {
+            "time": 54000,
+            "map_y": 3,
+            "name": "Skeleton"
+        },
+        {
+            "time": 58000,
+            "map_y": 1,
+            "name": "Troll"
+        },
+        {
+            "time": 62000,
+            "map_y": 2,
+            "name": "Grunt"
+        },
+        {
+            "time": 64000,
+            "map_y": 1,
+            "name": "OrcWarrior"
+        },
+        {
+            "time": 66000,
+            "map_y": 2,
+            "name": "Grunt"
+        },
+        {
+            "time": 68000,
+            "map_y": 3,
+            "name": "Skeleton"
+        },
+        {
+            "time": 70000,
+            "map_y": 1,
+            "name": "Troll"
+        },
+        {
+            "time": 72000,
+            "map_y": 4,
+            "name": "OrcChieftain"
+        },
+        {
+            "time": 74000,
+            "map_y": 0,
+            "name": "Troll"
+        }
+    ]
+}
