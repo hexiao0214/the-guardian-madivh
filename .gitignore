@@ -1,0 +1,81 @@
+
+# --- Python 核心 ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# --- 虚拟环境 (强烈建议保留) ---
+.venv/
+venv/
+ENV/
+env/
+pythonenv*/
+
+# --- 游戏引擎/框架缓存 ---
+# Pygame & 常见多媒体缓存
+.pygame/
+*.log
+
+# 如果你在用 Arcade 或 Ursina
+.ursina/
+logs/
+
+# --- 游戏资源 & 大文件 (建议根据需求取消注释) ---
+# 如果你的美术资源很大，通常建议用 Git LFS 或单独管理
+# *.mp4
+# *.wav
+# *.psd
+# *.aseprite
+
+# --- 操作系统/IDE 相关 ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- 打包/发布 (如 PyInstaller) ---
+*.spec
+dist/
+build/
+
+# --- 环境/密钥文件 ---
+.env
+.secrets
+
+# --- 测试相关 ---
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+htmlcov/
+.nosexy/
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# --- 其他 ---
+.ruff_cache/
+game_debug*.log
+session-*.md

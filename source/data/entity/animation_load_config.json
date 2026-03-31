@@ -1,0 +1,16 @@
+{
+    "_comment": "Animation load configuration - defines how each animation should be loaded",
+    "_schema_version": "1.0",
+    "default_mode": "FRAMES",
+    "_description": "Default mode for animations not explicitly listed below. Options: FRAMES, SPRITESHEET",
+    "entities": {
+        "_comment_entities": "Configure individual animations here. Each key is the animation name, value contains mode and optional spritesheet settings.",
+        "_example": {
+            "ExampleAnimation": {
+                "mode": "SPRITESHEET",
+                "atlas": "path/to/atlas.json",
+                "animation": "animation_sequence_name"
+            }
+        }
+    }
+}

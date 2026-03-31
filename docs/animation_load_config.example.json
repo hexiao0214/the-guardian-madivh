@@ -1,0 +1,28 @@
+{
+    "_comment": "Animation Load Configuration Example",
+    "_description": "This file shows how to configure animation loading modes. Uncomment and modify as needed.",
+    
+    "default_mode": "FRAMES",
+    
+    "entities": {
+        "_comment": "Add animations here to override the default loading mode",
+        
+        "ArcaneNormal": {
+            "_comment": "Example: Load from spritesheet",
+            "mode": "SPRITESHEET",
+            "atlas": "creatures_atlas.json",
+            "animation": "arcane_idle"
+        },
+        
+        "ArcaneAttack": {
+            "mode": "SPRITESHEET",
+            "atlas": "creatures_atlas.json",
+            "animation": "arcane_attack"
+        },
+        
+        "Grunt": {
+            "_comment": "Example: Explicitly use frame loading (same as default)",
+            "mode": "FRAMES"
+        }
+    }
+}
